@@ -43,7 +43,8 @@ export default function Footer() {
           <ul className="space-y-2">
             <li><Link to="/" className="hover:text-green-400 transition">Home</Link></li>
             <li><Link to="/about" className="hover:text-green-400 transition">About</Link></li>
-            <li><Link to="/skills" className="hover:text-green-400 transition">Skills</Link></li>
+            <li><Link to="/resume" className="hover:text-green-400 transition">Resume</Link></li>
+            <li><Link to="/projects" className="hover:text-green-400 transition">Projects</Link></li>
             <li><Link to="/contact" className="hover:text-green-400 transition">Contact</Link></li>
           </ul>
         </motion.div>
