@@ -5,7 +5,6 @@ require('dotenv').config();
 
 const allowedOrigin = [
     'http://localhost:5173',
-    'https://agportfolio1120.vercel.app',
 ];
 const app = express();
 
