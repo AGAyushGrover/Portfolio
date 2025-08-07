@@ -2,30 +2,39 @@ import { motion } from 'framer-motion';
 import { FaReact, FaNodeJs, FaHtml5, FaCss3Alt, FaNpm } from 'react-icons/fa';
 import { SiTailwindcss, SiMongodb, SiExpress } from 'react-icons/si';
 import project1 from '../assets/project1.png';
+import portfolio from '../assets/Portfolio.png';
 import project2 from '../assets/project2.png';
 import Navbar from '../components/Navbar';
 
 export default function Projects() {
   const projects = [
     {
-      img: project1,
+      img: portfolio,
       title: 'Portfolio Website',
       year: '2024',
-      link: 'https://your-live-link.com',
-      github: 'https://github.com/yourusername/portfolio',
+      link: 'https://agportfolio1120.vercel.app',
+      github: 'https://github.com/AGAyushGrover/Portfolio',
       description:
         'A modern portfolio to showcase my work and skills, built with React, Tailwind CSS and Framer Motion.',
     },
     {
       img: project2,
-      title: 'E-commerce App',
-      year: '2024',
-      link: 'https://your-ecommerce-live.com',
-      github: 'https://github.com/yourusername/ecommerce',
+      title: 'Kutumb',
+      year: '2025',
+      link: 'https://kutumb-ruddy.vercel.app',
+      github: 'https://github.com/AGAyushGrover/Kutumb',
       description:
-        'A full-stack E-commerce platform with secure payments, product listings and user authentication using MERN stack.',
+        'A full-stack platform with product listings and user authentication using MERN stack. It helps people find vendor, worder and supplies to build their dream home.',
     },
-    // Add more projects if needed
+    {
+      img: project1,
+      title: 'Vamika',
+      year: '2025',
+      link: 'https://vamika1120mj.vercel.app',
+      github: 'https://github.com/AGAyushGrover/Vamika',
+      description:
+        'A platform where people can get the climate updates in their locality, get disaster updates, shelter address.',
+    },
   ];
 
   const techStack = [

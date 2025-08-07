@@ -58,7 +58,7 @@ export default function Home() {
           </Link>
 
           <nav className="flex space-x-6 text-lg md:text-xl font-serif">
-            {['/', '/about', '/projects', '/contact'].map((path, idx) => {
+            {['/', '/about', '/resume' ,'/projects', '/contact'].map((path, idx) => {
               const label = path === '/' ? 'Home' : path.replace('/', '').replace(/^\w/, c => c.toUpperCase());
               return (
                 <Link
